@@ -19,6 +19,7 @@ These are tools, not programming languages. I set the direction: ideas, feature 
 ## Featured projects
 
 <!-- projects:start -->
+- [**aetherra**](https://github.com/r3dg0d/aetherra) — A planetarium, Earth globe, satellite tracker, flight tracker, launch mission control and spacecraft simulator in one browser tab. Every value is labeled live, delayed, predicted or simulated, so nothing is faked. <sub>TypeScript · Next.js · Three.js · CesiumJS</sub>
 - [**stream-able**](https://github.com/r3dg0d/stream-able) — An OBS-like recording, livestreaming and multistreaming studio that runs inside Minecraft, with interactive Chromium browser sources composited over gameplay. <sub>Java · Minecraft · Fabric</sub>
 - [**blurcam**](https://github.com/r3dg0d/blurcam) — A native C++20 Linux CLI that blurs, pixelates or distorts faces locally. No accounts, cloud inference or telemetry. <sub>C++ · Linux · Virtual camera</sub>
 - [**ghostfx**](https://github.com/r3dg0d/ghostfx) — 250+ original animated GLSL shaders for the Ghostty terminal, with a CLI that installs them safely and a Home Manager module. <sub>GLSL · Ghostty · NixOS</sub>
