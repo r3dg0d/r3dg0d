@@ -25,7 +25,7 @@ These are tools, not programming languages. I set the direction: ideas, feature 
 - [**ghostfx**](https://github.com/r3dg0d/ghostfx) — 250+ original animated GLSL shaders for the Ghostty terminal, with a CLI that installs them safely and a Home Manager module. <sub>GLSL · Ghostty · NixOS</sub>
 - [**ai-media-cli**](https://github.com/r3dg0d/ai-media-cli) — A local-first media CLI suite: Qwen image generation and editing, a 3D asset pipeline, video jobs and music generation. Model weights are not bundled. <sub>Python · Local-first · MCP</sub>
 - [**nixpresence**](https://github.com/r3dg0d/nixpresence) — A NixOS-friendly VRChat OSC chatbox compositor with an optional Discord Rich Presence daemon. <sub>Rust · VRChat · NixOS</sub>
-- [**dotfiles**](https://github.com/r3dg0d/dotfiles) — A deep-space niri desktop for NixOS: palette-driven configs, an SDDM theme and a procedural nebula wallpaper. <sub>NixOS · niri · Rice</sub>
+- [**dotfiles**](https://github.com/r3dg0d/dotfiles) — A clean, modern NixOS desktop: niri and the iNiR shell, fully declarative with flakes and Home Manager, with NiriCapture for screenshots and recording. <sub>NixOS · niri · iNiR</sub>
 <!-- projects:end -->
 
 Everything else public is on my [repositories page](https://github.com/r3dg0d?tab=repositories).
