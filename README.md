@@ -35,6 +35,14 @@ Software should be free to use, inspect, modify, and improve, and people should 
 
 ## GitHub stats
 
-[![r3dg0d's GitHub stats](https://github-readme-stats.vercel.app/api?username=r3dg0d&show_icons=true&custom_title=r3dg0d%20GitHub%20stats&bg_color=0d071a&title_color=c084fc&text_color=e9e4ff&icon_color=a855f7&border_color=6d28d9)](https://github.com/r3dg0d)
+<p>
+  <img src="https://raw.githubusercontent.com/r3dg0d/github-stats/main/generated/overview.svg" alt="r3dg0d's GitHub overview: contributions, commits, streaks, public repositories, pull requests and issues" width="49%">
+  <img src="https://raw.githubusercontent.com/r3dg0d/github-stats/main/generated/languages.svg" alt="Languages by code size across r3dg0d's public repositories" width="49%">
+</p>
+<p>
+  <img src="https://raw.githubusercontent.com/r3dg0d/github-stats/main/generated/activity.svg" alt="r3dg0d's weekly public contributions over the last 12 months" width="99%">
+</p>
+
+<sub>Self-hosted cards from public data, regenerated every six hours by <a href="https://github.com/r3dg0d/github-stats">r3dg0d/github-stats</a>. No third-party card service.</sub>
 
 <sub>Back to my site: [r3dg0d.github.io](https://r3dg0d.github.io)</sub>
